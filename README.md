@@ -1,4 +1,4 @@
-# GitHub Newbie Guide by fedpromptly.com    
+# GitHub Newbie Guide by fedpromptly.com
 
 <img width="2560" height="1440" alt="github-newbie-10" src="https://github.com/user-attachments/assets/b892bead-1d1b-4220-a22a-a8f66300ae10" />
 
@@ -35,7 +35,4 @@ Visit [download.html](download.html) for the public landing page or open [09-dow
 
 ## Important note
 
-Program rules, badge requirements, and event dates change. Always confirm current details on the official project website before acting.
-
-## Maintenance note
-Check official sources before relying on time-sensitive rules, dates, badge criteria, or program details.
+Program rules, badge requirements, and event dates change. Always confirm current details on the official project website before acting, and check official sources before relying on time-sensitive rules, dates, badge criteria, or program details.
