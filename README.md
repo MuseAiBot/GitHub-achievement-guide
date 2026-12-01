@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # GitHub Newbie Guide by fedpromptly.com
 
 <img width="2560" height="1440" alt="github-newbie-10" src="https://github.com/user-attachments/assets/b892bead-1d1b-4220-a22a-a8f66300ae10" />
