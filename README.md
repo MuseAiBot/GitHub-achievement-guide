@@ -49,3 +49,8 @@ Visit [download.html](download.html) for the public landing page or open [09-dow
 ## Important note
 
 Program rules, badge requirements, and event dates change. Always confirm current details on the official project website before acting, and check official sources before relying on time-sensitive rules, dates, badge criteria, or program details.
+
+
+## Screenshots
+
+![social-image.png](social-image.png)
