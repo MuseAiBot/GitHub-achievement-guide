@@ -3,3 +3,8 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
 .search-label{display:block;margin-top:28px;margin-bottom:8px;font-weight:800;color:var(--ink)}.resource-search{width:100%;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:16px 18px;outline:none;box-shadow:0 8px 20px rgba(38,55,110,.05)}.resource-search:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(49,94,251,.13)}.feature-card label{display:flex;align-items:center;gap:10px}.feature-card input{accent-color:var(--blue);width:19px;height:19px}
+
+/* Achievement badges */
+.achievement-img{width:96px;height:96px;object-fit:contain;display:block;margin:4px 0 14px}
+.achievement-tiers{font-size:.88rem;color:var(--muted);margin:10px 0 0}
+.achievement-tiers b{color:var(--ink)}

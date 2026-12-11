@@ -2,19 +2,36 @@
 
 GitHub profile achievements are small visual signals of participation. They can make a profile more interesting, but they are not a substitute for useful work, clear documentation, or respectful collaboration. GitHub changes achievement names, criteria, and availability from time to time, so confirm current requirements in the official GitHub documentation and on your own profile.
 
-## Quick reference
+Badges are earned automatically by real activity — you cannot add them by hand. They can take a few minutes to 24 hours to appear after the qualifying activity. Achievements are on by default; hide them in profile settings if you prefer (uncheck "Show Achievements on my profile"). Starstruck and Quickdraw follow your emoji skin tone (Settings → Appearance).
 
-| Achievement or highlight | General idea | Beginner-safe path |
+## Quick reference — every achievement
+
+### Earnable today
+
+| Badge | Achievement | How to earn it | Tiers (Default / Bronze / Silver / Gold) |
+|---|---|---|---|
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" alt="Quickdraw badge" width="64" /> | **Quickdraw** | Close an issue or pull request within **5 minutes** of opening it. | 1 — no tiers |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" alt="YOLO badge" width="64" /> | **YOLO** | Merge **your own** pull request with no review. | 1 — no tiers |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" alt="Pull Shark badge" width="64" /> | **Pull Shark** | Open pull requests that get merged. | 2 / 16 / 128 / 1024 merged PRs |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" alt="Pair Extraordinaire badge" width="64" /> | **Pair Extraordinaire** | Merged pull requests containing co-authored commits (`Co-authored-by: Name <email>`). | 1 / 10 / 24 / 48 co-authored merges |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" alt="Galaxy Brain badge" width="64" /> | **Galaxy Brain** | Have a reply marked as the accepted answer in a repository Discussion. Not awarded in GitHub Community since Feb 2024. | 2 / 8 / 16 / 32 accepted answers |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" alt="Starstruck badge" width="64" /> | **Starstruck** | Create a repository that reaches this many stars. | 16 / 128 / 512 / 4096 stars on one repo |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/public-sponsor-default.png" alt="Public Sponsor badge" width="64" /> | **Public Sponsor** | Sponsor an open source contributor via GitHub Sponsors. | 1 — no tiers |
+| <img src="../assets/img/achievements/finishing-touch.svg" alt="Finishing Touch badge" width="64" /> | **Finishing Touch** | Author a merged pull request that GitHub counts as improving its own UI quality. | 1 / 4 / 16 / 32 qualifying PRs |
+
+### No longer earnable
+
+| Badge | Achievement | Why it is gone |
 |---|---|---|
-| Quickdraw | A qualifying issue or pull request is closed quickly after opening. | Use a clearly labelled practice issue in a repository that welcomes it; never create noise in an unrelated project. |
-| Starstruck | A repository reaches a required star milestone. | Publish something useful, document it well, and share it only with people who may benefit. Never buy or exchange stars. |
-| Pair Extraordinaire | A merged contribution includes meaningful co-authorship. | Pair with another contributor when both people actually contributed and agree to the attribution. |
-| Pull Shark | Qualifying pull requests are merged. | Make real, focused pull requests that solve a documented problem. |
-| Galaxy Brain | Helpful answers are accepted in eligible discussions. | Answer questions you understand and verify the answer before posting. |
-| YOLO | A qualifying pull request is merged without a review approval. | Use only a repository you control or a project whose rules explicitly allow it; never bypass review on someone else’s protected code. |
-| Public Sponsor | Public sponsorship activity is recognized by GitHub. | Read the current GitHub Sponsors rules and make any financial decision voluntarily. |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/arctic-code-vault-contributor-default.png" alt="Arctic Code Vault Contributor badge" width="64" /> | **Arctic Code Vault Contributor** | You contributed to a public repo in the 2020 GitHub Archive Program snapshot (2 Feb 2020). Event over — if you have it, it stays on your profile. |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/mars-2020-contributor-default.png" alt="Mars 2020 Contributor badge" width="64" /> | **Mars 2020 Contributor** | You had a commit on a repo/version NASA JPL used for the Ingenuity helicopter. Awarded 19 Apr 2021. Event over. |
 
-Some historical or limited-time achievements are not earnable today. Examples include event-specific or archival achievements such as Mars 2020 Contributor and Arctic Code Vault Contributor. A missing badge is not a failure; it may simply be unavailable.
+### Not released yet — do not chase these
+
+| Badge | Achievement | Status |
+|---|---|---|
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/heart-on-your-sleeve-default.png" alt="Heart On Your Sleeve badge" width="64" /> | **Heart On Your Sleeve** | Experimental. React to something with a heart emoji. GitHub has not announced a public launch. |
+| <img src="https://github.githubassets.com/images/modules/profile/achievements/open-sourcerer-default.png" alt="Open Sourcerer badge" width="64" /> | **Open Sourcerer** | Experimental. Pull requests merged across multiple public repositories. GitHub has not announced a public launch. |
 
 ## How to participate responsibly
 
@@ -63,9 +80,28 @@ Build a useful project or resource, write a clear README, make it easy to run, a
 
 Find a genuine unanswered question in an eligible discussion, read existing replies, write a precise answer, and include evidence or a reproducible example. An accepted answer depends on the question owner and the discussion rules.
 
+### Pair Extraordinaire-style practice
+
+Pair with another contributor on a real change. When you commit, add a `Co-authored-by: Name <email>` trailer for the other person (or use GitHub's co-author UI) — only where both people actually contributed and agree to the attribution. Open the pull request and get it merged. One co-authored merge earns the base badge; 10, 24, and 48 earn bronze, silver, and gold.
+
 ### Public sponsorship
 
 GitHub Sponsors and other funding services involve real money. Review the service terms, privacy implications, and your own budget. Sponsorship is optional, and no achievement is worth financial pressure.
+
+### Finishing Touch
+
+This one is narrow by design: only merged pull requests that GitHub classifies as improving its own UI quality count. It is not something a beginner can plan for — treat it as a badge that finds you if you ever contribute UI improvements to GitHub's own repositories, not as a checklist item.
+
+## Fastest wins, in order
+
+1. **Quickdraw** — about 5 minutes. Open a practice issue in your own repo, close it within 5 minutes.
+2. **YOLO** — about 10 minutes. Open a PR in your own repo and merge it without a review.
+3. **Pull Shark** — 2 merged PRs. Two small, real changes merged in your own repos.
+4. **Pair Extraordinaire** — 1 co-authored merge. Grab a friend and co-author one real change.
+5. **Galaxy Brain** — answer Discussions over a week or two until 2 answers are accepted.
+6. **Starstruck** — ship and promote a real project until one repo reaches 16 stars.
+7. **Public Sponsor** — sponsor a maintainer you already rely on, if your budget allows.
+8. **Finishing Touch** — only if a UI-improvement PR of yours is merged by GitHub.
 
 ## Does an achievement help a profile?
 
@@ -81,3 +117,4 @@ GitHub’s interface may provide an emoji skin-tone preference under account app
 [2]: https://docs.github.com/en/get-started/learning-about-github/github-glossary "GitHub glossary"
 [3]: https://docs.github.com/en/sponsors "GitHub Sponsors documentation"
 [4]: https://shields.io/ "Shields.io badge service"
+[5]: https://github.com/christianalberto/github-profile-achievements "Community-verified achievement catalog (criteria, tiers, retired and unreleased badges)"
