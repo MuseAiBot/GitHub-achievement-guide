@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use GitHub-achievement-guide, please cite it as below."
+type: software
+title: GitHub-achievement-guide
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "GitHub Newbie Guide - a practical, welcoming path from creating a GitHub account to making a confident first open-source contribution."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/GitHub-achievement-guide"
+url: "https://museaibot.github.io/GitHub-achievement-guide/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
