@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=GitHub-achievement-guide&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="GitHub-achievement-guide banner" />
+
 # GitHub-achievement-guide
 
 ![Github Achievement Guide](assets/hero.svg)
